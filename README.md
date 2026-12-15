@@ -43,4 +43,4 @@ Github Repository: https://github.com/izzaiftikhar/progree-internship.git
 Developer: Izza Iftikhar  
 Program: Progree Backend Development Internship
 
-(https://gitdiagram.com/izzaiftikhar/progree_backend_internship_tasks?utm_source=readme&utm_medium=picture)
+[![Architecture diagram of izzaiftikhar/progree_backend_internship_tasks](https://gitdiagram.com/izzaiftikhar/progree_backend_internship_tasks/diagram.png)](https://gitdiagram.com/izzaiftikhar/progree_backend_internship_tasks?utm_source=readme&utm_medium=picture)
