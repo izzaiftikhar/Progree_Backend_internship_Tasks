@@ -42,3 +42,5 @@ Environment credentials, sensitive configuration, and local dependencies are exc
 Github Repository: https://github.com/izzaiftikhar/progree-internship.git
 Developer: Izza Iftikhar  
 Program: Progree Backend Development Internship
+
+(https://gitdiagram.com/izzaiftikhar/progree_backend_internship_tasks?utm_source=readme&utm_medium=picture)
